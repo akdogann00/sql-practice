@@ -11,11 +11,12 @@ This repository contains my SQL learning journey and beginner-level database exe
 
 ## 💻 Project Folders
 
-- **A. Ogrenciler** — Student and department tables (`2.ogrencibolum.sql`)
-- **B. Fabrika** — Factory list queries (`2.fabrikalistesi.sql`)
-- **C. Kirtasiye** — Stationery items queries (`3.kirtasiye.sql`)
-- **D. Doktorliste** — Doctor list tables (`4.doktorliste.sql`)
-- 
+- **A. Ogrenciler** — Student and department tables 
+- **B. Fabrika** — Factory list queries 
+- **C. Kirtasiye** — Stationery items queries 
+- **D. Doktorliste** — Doctor list tables 
+- **E. Kahveci** — Coffee shop database practice 
+- **F. Ogrenciburs** — Student scholarship status queries 
 
 ## 🎯 Goals
 
