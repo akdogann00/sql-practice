@@ -11,17 +11,9 @@ This repository contains my SQL learning journey and beginner-level database exe
 
 ## 💻 Projects
 
-1. Student Database
-
-- Creating a student table
-- Inserting student information
-- Retrieving records
-
-## 2. Stationery Database
-
-- Creating a stationery products table
-- Adding product names, categories, and prices
-- Practicing data retrieval and filtering
+## Folders
+- **A. Ogrenciler** — Student and department tables (`2.ogrencibolum.sql`)
+- **B. Fabrika** — Factory list queries (`2.fabrikalistesi.sql`)
 
 ## 🎯 Goals
 
