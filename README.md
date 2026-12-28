@@ -9,11 +9,13 @@ This repository contains my SQL learning journey and beginner-level database exe
 - Filtering data (WHERE)
 - Primary Keys (PRIMARY KEY)
 
-## 💻 Projects
+## 💻 Project Folders
 
-## Folders
 - **A. Ogrenciler** — Student and department tables (`2.ogrencibolum.sql`)
 - **B. Fabrika** — Factory list queries (`2.fabrikalistesi.sql`)
+- **C. Kirtasiye** — Stationery items queries (`3.kirtasiye.sql`)
+- **D. Doktorliste** — Doctor list tables (`4.doktorliste.sql`)
+- 
 
 ## 🎯 Goals
 
