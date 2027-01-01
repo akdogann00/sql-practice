@@ -1,0 +1,1 @@
+SELECT * FROM ogrenciler WHERE sinif IN ('10', '10-B');
